@@ -4,12 +4,12 @@
 I make robots for fun
 
 
-Full-time curious cat, part-time student and robotics researcher
+Full-time curious cat, part-time student and robotics researcher, pursuing my Master's in Robotics
 
 
 I blog sometimes: https://medium.com/@vallari.ashar13 
 
-Currently exploring :
+Currently exploring @ TU DELFT:
 - 🧠 Robotic Perception & Sensor Fusion
 - 🌐 Autonomous Navigation with ROS2
 - ⚛️ Quantum-inspired AI systems
