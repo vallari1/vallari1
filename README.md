@@ -9,7 +9,7 @@ Full-time curious cat, part-time student and robotics researcher, pursuing my Ma
 
 I blog sometimes: https://medium.com/@vallari.ashar13 
 
-Currently exploring @ TU DELFT:
+Currently doing MSc Robotics @ TU DELFT:
 - 🧠 Robotic Perception & Sensor Fusion
 - 🌐 Autonomous Navigation with ROS2
 - ⚛️ Quantum-inspired AI systems
